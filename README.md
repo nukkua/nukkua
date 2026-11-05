@@ -1,6 +1,6 @@
 ### hey, i'm nukkua.
 
-I'm a computer science student interested in low-level programming, algorithms, and understanding how things work under the hood.
+I'm a computer science graduate interested in low-level programming, algorithms, and understanding how things work under the hood.
 
 - 2× ICPC South America Regional Finalist
 - Currently exploring Zig, Rust, and C++
