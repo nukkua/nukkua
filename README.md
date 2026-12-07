@@ -27,4 +27,4 @@ Frontend developer from La Paz, Bolivia. I build web apps with **React, Next.js,
 
 ### 📫 Contact
 
-[Portfolio](https://portfolio-five-phi-83kdy5yhd7.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/marco-pancakes/) · [Codeforces](https://codeforces.com/profile/nukkua) · your.new.email@gmail.com
+[Portfolio](https://portfolio-five-phi-83kdy5yhd7.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/marco-pancakes/) · [Codeforces](https://codeforces.com/profile/nukkua) · marco.salazar.2014.com@gmail.com
