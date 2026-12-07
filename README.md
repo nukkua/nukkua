@@ -9,6 +9,7 @@ Frontend developer from La Paz, Bolivia. I build web apps with **React, Next.js,
 
 ### 🛠️ Stack
 **Frontend:** React · Next.js · TypeScript · Tailwind CSS · Vue 3 · Pinia · Quasar
+
 **Backend & tools:** Supabase · Node.js · .NET · Git · Linux · Neovim
 **Also:** C++ (competitive programming), Rust, Zig
 
