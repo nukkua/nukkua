@@ -19,6 +19,7 @@ Frontend developer from La Paz, Bolivia. I build web apps with **React, Next.js,
 | [**Vim Trainer**](#) | Interactive web app to learn Vim motions, with progress tracking. *(in progress)* | Next.js · Supabase · TypeScript |
 | [**Checklo**](https://github.com/nukkua/checklo) | Shared to-do and calendar app for couples. | Vue 3 · Pinia · TypeScript |
 | [**petal.nvim**](https://github.com/nukkua/petal.nvim) | Magit-style git client for Neovim: async, hunk staging, GitHub PRs. | Lua |
+| [**Amanu**](https://github.com/nukkua/violence-detection-ba) | Undergraduate thesis (approved): hands-free domestic-violence alert system. Android app + FastAPI + CRNN neural network that classifies audio and alerts a trusted contact via Telegram. | Kotlin · Python · TensorFlow |
 
 ### 📫 Contact
 [Portfolio](https://portfolio-five-phi-83kdy5yhd7.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/marco-pancakes/) · [Codeforces](https://codeforces.com/profile/nukkua) · your-email@gmail.com
