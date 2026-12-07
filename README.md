@@ -22,4 +22,4 @@ Frontend developer from La Paz, Bolivia. I build web apps with **React, Next.js,
 | [**Amanu**](https://github.com/nukkua/violence-detection-ba) | Undergraduate thesis (approved): hands-free domestic-violence alert system. Android app + FastAPI + CRNN neural network that classifies audio and alerts a trusted contact via Telegram. | Kotlin · Python · TensorFlow |
 
 ### 📫 Contact
-[Portfolio](https://portfolio-five-phi-83kdy5yhd7.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/marco-pancakes/) · [Codeforces](https://codeforces.com/profile/nukkua) · your-email@gmail.com
+[Portfolio](https://portfolio-five-phi-83kdy5yhd7.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/marco-pancakes/) · [Codeforces](https://codeforces.com/profile/nukkua) · marco.salazar.2014.com@gmail.com
