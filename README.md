@@ -13,7 +13,7 @@ Frontend developer from La Paz, Bolivia. I build web apps with **React, Next.js,
 
 **Backend & tools:** Supabase · Node.js · .NET · Git · Linux · Neovim
 
-**Also:** C++ (competitive programming), Rust, Zig
+**Also:** C++ (competitive programming), Rust
 
 ### 🚀 Featured projects
 
