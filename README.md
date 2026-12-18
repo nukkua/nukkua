@@ -16,4 +16,4 @@ React · Next.js · Vue 3 · TypeScript · Tailwind CSS · Supabase · Node.js �
 
 ### 📫 Contact
 
-[Portfolio](https://portfolio-five-phi-83kdy5yhd7.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/marco-pancakes/) · [Codeforces](https://codeforces.com/profile/nukkua) · marco.salazar.2014.com@gmail.com
+[Portfolio](https://nukkua.github.io/) · [LinkedIn](https://www.linkedin.com/in/marco-pancakes/) · [Codeforces](https://codeforces.com/profile/nukkua) · marco.salazar.2014.com@gmail.com
